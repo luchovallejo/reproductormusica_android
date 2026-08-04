@@ -1,0 +1,50 @@
+name: reproductormusica_android
+description: Reproductor de música local para Android
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2   # ✅ NUEVO — guarda el tema elegido
+
+  # Audio — en Android SÍ usamos just_audio_background (notificación + background)
+  just_audio: ^0.9.36
+  just_audio_background: ^0.0.1-beta.12
+
+  # Base de datos — sqflite NATIVO de Android (sin FFI)
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.2
+
+  # Archivos y permisos
+  file_picker: ^11.0.2
+  permission_handler: ^11.3.0
+  device_info_plus: ^9.1.0
+
+  # Metadatos ID3
+  metadata_god: ^0.5.0
+
+  # Estado
+  provider: ^6.1.1
+
+  cupertino_icons: ^1.0.6
+  sqflite_common_ffi: ^2.4.0+3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icon/nuevo ícono.png"
+  adaptive_icon_background: "#121212"
+  adaptive_icon_foreground: "assets/icon/nuevo ícono.png"
+
+flutter:
+  uses-material-design: true
